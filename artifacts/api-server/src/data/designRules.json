@@ -1,0 +1,114 @@
+{
+  "version": "1.0",
+  "styles": {
+    "moderno": {
+      "label": "Moderno",
+      "materials": ["marble", "grey-stone", "concrete", "grass"],
+      "primaryMaterial": "marble",
+      "allowedPlantTypes": ["palma", "arbusto", "cactus", "agave", "yuca"],
+      "forbiddenMaterials": ["mulch", "soil"],
+      "densityMultiplier": 0.6,
+      "spacingMultiplier": 1.3,
+      "notes": "Geometría recta, evitar flores coloridas"
+    },
+    "tropical": {
+      "label": "Tropical",
+      "materials": ["grass", "mulch", "white-stone", "soil"],
+      "primaryMaterial": "grass",
+      "allowedPlantTypes": ["palma", "arbusto", "helecho", "bromelia", "bambú", "areca", "ficus"],
+      "forbiddenMaterials": ["marble", "concrete"],
+      "densityMultiplier": 1.2,
+      "spacingMultiplier": 0.8,
+      "notes": "Alta densidad, mezclar texturas orgánicas"
+    },
+    "minimalista": {
+      "label": "Minimalista",
+      "materials": ["marble", "white-stone", "gravel", "concrete"],
+      "primaryMaterial": "white-stone",
+      "allowedPlantTypes": ["agave", "cactus", "yuca", "bambú", "cycas"],
+      "forbiddenMaterials": ["mulch", "soil", "red-stone"],
+      "densityMultiplier": 0.3,
+      "spacingMultiplier": 2.0,
+      "notes": "Máximo 3 especies, grandes espacios abiertos"
+    },
+    "residencial_mexico": {
+      "label": "Residencial México",
+      "materials": ["red-stone", "gravel", "grass", "mulch"],
+      "primaryMaterial": "red-stone",
+      "allowedPlantTypes": ["nopal", "agave", "bugambilia", "jacaranda", "palma", "arbusto", "yuca"],
+      "forbiddenMaterials": ["marble", "grey-stone"],
+      "densityMultiplier": 0.9,
+      "spacingMultiplier": 1.0,
+      "notes": "Plantas nativas mexicanas, tezontle y cantera"
+    }
+  },
+  "landscaping": {
+    "treePlacement": "back",
+    "spacingMinM": 1.5,
+    "spacingPalmM": 2.5,
+    "maxDensityPlantsPerM2": 0.7,
+    "minDensityPlantsPerM2": 0.1,
+    "layeringRule": "tall-back mid-center ground-front",
+    "zones": {
+      "focal": { "percentage": 20, "plants": ["palma", "árbol"] },
+      "midLayer": { "percentage": 40, "plants": ["arbusto", "planta"] },
+      "groundCover": { "percentage": 40, "plants": ["pasto", "piedra", "grava"] }
+    }
+  },
+  "validCombinations": [
+    ["marble", "grey-stone"],
+    ["marble", "grass"],
+    ["grass", "mulch"],
+    ["red-stone", "gravel"],
+    ["concrete", "marble"],
+    ["white-stone", "gravel"],
+    ["mulch", "white-stone"],
+    ["concrete", "grey-stone"],
+    ["grass", "white-stone"],
+    ["gravel", "grey-stone"]
+  ],
+  "invalidCombinations": [
+    ["marble", "mulch"],
+    ["marble", "soil"],
+    ["concrete", "mulch"],
+    ["concrete", "soil"],
+    ["marble", "red-stone"]
+  ],
+  "restrictions": {
+    "maxMaterialsPerDesign": 3,
+    "maxPlantSpecies": 6,
+    "minAreaPerPalmM2": 8,
+    "maxTreesPerZone": 2,
+    "requireGroundCover": true,
+    "requireFocalPoint": false
+  },
+  "placementRules": {
+    "palm": { "position": "back", "minWallDistanceM": 1.5 },
+    "árbol": { "position": "back", "minWallDistanceM": 1.5 },
+    "arbusto": { "position": "mid", "groupSizes": [3, 5, 7] },
+    "groundCover": { "position": "front", "coveragePercent": 40 }
+  },
+  "costPerM2_MXN": {
+    "grass": 120,
+    "concrete": 350,
+    "marble": 480,
+    "gravel": 180,
+    "red-stone": 200,
+    "grey-stone": 220,
+    "white-stone": 250,
+    "black-stone": 210,
+    "mulch": 90,
+    "soil": 60,
+    "chukum-beige": 320,
+    "multi-stone": 240,
+    "madera-oscura": 450,
+    "madera-clara": 380,
+    "gravilla-oscura": 170,
+    "gravilla-clara": 160
+  },
+  "quotation": {
+    "laborPercent": 35,
+    "overheadPercent": 15,
+    "marginPercent": 25
+  }
+}
